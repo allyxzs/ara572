@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+<rect width="100%" height="100%" fill="#c9a06b"/>
+<rect x="382" y="0" width="56" height="380" fill="#e8dcc0" opacity="0.55"/>
+<rect x="70" y="36" width="680" height="308" fill="#fffdf4" stroke="#7d5530" stroke-width="2"/>
+<text x="410" y="72" text-anchor="middle" font-family="Courier New,monospace" font-size="21" font-weight="bold" fill="#3d2c18">ARA 572 E-commerce — funil de conversão</text>
+<text x="410" y="94" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#7d5530">Papel & Fio (loja fictícia da demo) · conversão geral 1,5% · ticket médio R$ 160,1 · gerado pelo próprio código</text>
+<text x="196" y="135" text-anchor="end" font-family="Courier New,monospace" font-size="15" fill="#3d2c18">visitas</text>
+<rect x="206" y="116" width="470.0" height="26" fill="#b98a52"/>
+<text x="684.0" y="135" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#3d2c18">1240</text>
+<text x="196" y="177" text-anchor="end" font-family="Courier New,monospace" font-size="15" fill="#3d2c18">produto</text>
+<rect x="206" y="158" width="331.8" height="26" fill="#a87a44"/>
+<text x="545.8" y="177" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#3d2c18">618 (49,8%)</text>
+<text x="196" y="219" text-anchor="end" font-family="Courier New,monospace" font-size="15" fill="#3d2c18">carrinho</text>
+<rect x="206" y="200" width="153.3" height="26" fill="#96683a"/>
+<text x="367.3" y="219" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#3d2c18">132 (21,4%)</text>
+<text x="196" y="261" text-anchor="end" font-family="Courier New,monospace" font-size="15" fill="#3d2c18">checkout</text>
+<rect x="206" y="242" width="88.5" height="26" fill="#7d5530"/>
+<text x="302.5" y="261" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#3d2c18">44 (33,3%)</text>
+<text x="196" y="303" text-anchor="end" font-family="Courier New,monospace" font-size="15" fill="#3d2c18">pedidos</text>
+<rect x="206" y="284" width="58.2" height="26" fill="#2e6f5e"/>
+<text x="272.2" y="303" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#3d2c18">19 (43,2%)</text>
+<rect x="92" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="97" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="104" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="108" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="114" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="119" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="126" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="130" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="136" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="141" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="148" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="152" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="158" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="163" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="170" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="174" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="180" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="185" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="192" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="196" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="202" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="207" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="214" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="218" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="224" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="229" y="314" width="4" height="20" fill="#3d2c18"/>
+<rect x="236" y="314" width="1" height="20" fill="#3d2c18"/>
+<rect x="240" y="314" width="3" height="20" fill="#3d2c18"/>
+<rect x="246" y="314" width="2" height="20" fill="#3d2c18"/>
+<rect x="251" y="314" width="4" height="20" fill="#3d2c18"/>
+<text x="480" y="328" text-anchor="middle" font-family="Courier New,monospace" font-size="12" fill="#7d5530">largura em raiz quadrada da contagem · % = conversão da etapa anterior</text>
+</svg>

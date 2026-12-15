@@ -1,0 +1,229 @@
+{
+  "funil": {
+    "adicoes_carrinho": 132,
+    "checkouts_iniciados": 44,
+    "pedidos": 19,
+    "visitas": 1240,
+    "visualizacoes_produto": 618
+  },
+  "loja": "Papel & Fio (loja fictícia da demo)",
+  "pedidos": [
+    {
+      "canal": "site",
+      "data": "2026-11-28",
+      "desconto": 0.0,
+      "frete": 19.9,
+      "id": "PF-1001",
+      "itens": 2,
+      "status": "entregue",
+      "valor_produtos": 189.8
+    },
+    {
+      "canal": "marketplace",
+      "data": "2026-11-29",
+      "desconto": 9.0,
+      "frete": 14.9,
+      "id": "PF-1002",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 89.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-11-30",
+      "desconto": 26.77,
+      "frete": 0.0,
+      "id": "PF-1003",
+      "itens": 3,
+      "status": "entregue",
+      "valor_produtos": 267.7
+    },
+    {
+      "canal": "whatsapp",
+      "data": "2026-12-01",
+      "desconto": 0.0,
+      "frete": 16.9,
+      "id": "PF-1004",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 129.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-02",
+      "desconto": 0.0,
+      "frete": 0.0,
+      "id": "PF-1005",
+      "itens": 2,
+      "status": "entregue",
+      "valor_produtos": 219.8
+    },
+    {
+      "canal": "marketplace",
+      "data": "2026-12-03",
+      "desconto": 0.0,
+      "frete": 12.9,
+      "id": "PF-1006",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 74.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-04",
+      "desconto": 34.96,
+      "frete": 0.0,
+      "id": "PF-1007",
+      "itens": 4,
+      "status": "entregue",
+      "valor_produtos": 349.6
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-05",
+      "desconto": 0.0,
+      "frete": 21.9,
+      "id": "PF-1008",
+      "itens": 2,
+      "status": "enviado",
+      "valor_produtos": 159.8
+    },
+    {
+      "canal": "whatsapp",
+      "data": "2026-12-06",
+      "desconto": 10.0,
+      "frete": 15.9,
+      "id": "PF-1009",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 99.9
+    },
+    {
+      "canal": "marketplace",
+      "data": "2026-12-07",
+      "desconto": 0.0,
+      "frete": 17.9,
+      "id": "PF-1010",
+      "itens": 2,
+      "status": "entregue",
+      "valor_produtos": 178.8
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-08",
+      "desconto": 0.0,
+      "frete": 18.9,
+      "id": "PF-1011",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 139.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-09",
+      "desconto": 20.48,
+      "frete": 0.0,
+      "id": "PF-1012",
+      "itens": 2,
+      "status": "aguardando_pagamento",
+      "valor_produtos": 204.8
+    },
+    {
+      "canal": "marketplace",
+      "data": "2026-12-10",
+      "desconto": 0.0,
+      "frete": 11.9,
+      "id": "PF-1013",
+      "itens": 1,
+      "status": "entregue",
+      "valor_produtos": 64.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-11",
+      "desconto": 0.0,
+      "frete": 0.0,
+      "id": "PF-1014",
+      "itens": 3,
+      "status": "enviado",
+      "valor_produtos": 289.7
+    },
+    {
+      "canal": "whatsapp",
+      "data": "2026-12-12",
+      "desconto": 0.0,
+      "frete": 16.9,
+      "id": "PF-1015",
+      "itens": 2,
+      "status": "separando",
+      "valor_produtos": 149.8
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-12",
+      "desconto": 0.0,
+      "frete": 19.9,
+      "id": "PF-1016",
+      "itens": 1,
+      "status": "cancelado",
+      "valor_produtos": 119.9
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-13",
+      "desconto": 0.0,
+      "frete": 14.9,
+      "id": "PF-1017",
+      "itens": 1,
+      "status": "enviado",
+      "valor_produtos": 94.9
+    },
+    {
+      "canal": "marketplace",
+      "data": "2026-12-14",
+      "desconto": 19.98,
+      "frete": 0.0,
+      "id": "PF-1018",
+      "itens": 2,
+      "status": "separando",
+      "valor_produtos": 199.8
+    },
+    {
+      "canal": "site",
+      "data": "2026-12-14",
+      "desconto": 0.0,
+      "frete": 13.9,
+      "id": "PF-1019",
+      "itens": 1,
+      "status": "aguardando_pagamento",
+      "valor_produtos": 84.9
+    },
+    {
+      "canal": "whatsapp",
+      "data": "2026-12-15",
+      "desconto": 0.0,
+      "frete": 17.9,
+      "id": "PF-1020",
+      "itens": 2,
+      "status": "pago",
+      "valor_produtos": 174.8
+    }
+  ],
+  "periodo": "2026-11-28 a 2026-12-15",
+  "trocas": [
+    {
+      "data_solicitacao": "2026-12-02",
+      "motivo": "tamanho",
+      "pedido_id": "PF-1002",
+      "status": "concluida",
+      "valor": 89.9
+    },
+    {
+      "data_solicitacao": "2026-12-08",
+      "motivo": "defeito",
+      "pedido_id": "PF-1007",
+      "status": "aguardando_retorno",
+      "valor": 87.4
+    }
+  ]
+}

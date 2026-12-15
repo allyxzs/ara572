@@ -1,0 +1,18 @@
+[package]
+name = "ara572"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 572 · E-commerce — loja virtual, checkout, frete e pós-venda (família ARA 5xx)"
+license = "MIT"
+
+[lib]
+name = "ara572"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara572"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
